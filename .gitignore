@@ -1,0 +1,42 @@
+# Conda environments and tool directories
+RFdiffusion/
+RFdiffusionAA/
+rf_diffusion_all_atom/
+ProteinMPNN/
+LigandMPNN/
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+*.egg-info/
+
+# Run outputs
+results/
+results_ligandmpnn/
+yaml_inputs/
+sequences/
+selected_sequences/
+ligandmpnn_output/
+RFdiffusionAA/
+
+# Intermediate files
+/tmp/
+*.log
+*.out
+
+# Filtered result tables (re-generated from results/)
+filtered_candidates.csv
+filtered_candidates.json
+filtered_lmpnn_candidates.csv
+
+# Generated report
+report_de_novo_design_round1.docx
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
